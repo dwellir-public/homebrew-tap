@@ -5,21 +5,21 @@
 class Dwellir < Formula
   desc "Dwellir CLI — Blockchain RPC infrastructure from your terminal"
   homepage "https://dwellir.com"
-  version "0.10.0"
+  version "0.10.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dwellir-public/cli/releases/download/v0.10.0/dwellir_darwin_amd64.tar.gz"
-      sha256 "358fcbef5f380fba1d5f5f9636e45e54d5573145cfa8bef99ff6ad4cc59dc6d1"
+      url "https://github.com/dwellir-public/cli/releases/download/v0.10.1/dwellir_darwin_amd64.tar.gz"
+      sha256 "a9f7616c7fc9e416cf31f58fa23b3121dea4ddefa5b875a070d1d08d60b8a919"
 
       define_method(:install) do
         bin.install "dwellir"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dwellir-public/cli/releases/download/v0.10.0/dwellir_darwin_arm64.tar.gz"
-      sha256 "0bf78e67c89a6463ea7f6c6b29890588f91fe6d539f3af02a3b106191da56082"
+      url "https://github.com/dwellir-public/cli/releases/download/v0.10.1/dwellir_darwin_arm64.tar.gz"
+      sha256 "3f3460c609d15ea68559ae9e94e5ee184c0da3f2e0ec0d9ccc234958eb6517fb"
 
       define_method(:install) do
         bin.install "dwellir"
@@ -29,15 +29,15 @@ class Dwellir < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dwellir-public/cli/releases/download/v0.10.0/dwellir_linux_amd64.tar.gz"
-      sha256 "1461f216bb821e0e797402d16ceee3bc94abf6310a5674a6356f2552d3e6916a"
+      url "https://github.com/dwellir-public/cli/releases/download/v0.10.1/dwellir_linux_amd64.tar.gz"
+      sha256 "e0b61c80a74c39d1ea8469089d157fcbc1d592c2ef505c27dbaf96ca235842f8"
       define_method(:install) do
         bin.install "dwellir"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dwellir-public/cli/releases/download/v0.10.0/dwellir_linux_arm64.tar.gz"
-      sha256 "74c1ec0764215f2ca451a0ebe3cc65a25f83f56c1cd95191d9514d50aa11320c"
+      url "https://github.com/dwellir-public/cli/releases/download/v0.10.1/dwellir_linux_arm64.tar.gz"
+      sha256 "0166abb6ed9114fc6836274b8d5db262cc68c8ca178b3835a7d74c73c3c68a51"
       define_method(:install) do
         bin.install "dwellir"
       end
